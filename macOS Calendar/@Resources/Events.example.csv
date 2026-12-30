@@ -1,0 +1,3 @@
+Title,Start,End,AllDay,Type,Color
+"Example appointment","2026-10-23T10:30:00","2026-10-23T11:30:00",false,Event,#4B9EFF
+"Example all-day task","2026-10-24","2026-10-25",true,Todo,#FF9500
